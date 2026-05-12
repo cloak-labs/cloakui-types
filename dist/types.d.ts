@@ -37,10 +37,10 @@ export type TImageProps<TStyle = Record<string, any>, TClassName = string> = {
     cntrClassName?: ClassValue;
     cntrStyle?: TStyle;
     captionClassName?: string;
-    noShadow?: boolean;
     sizes?: string;
     srcSet?: string;
 };
 export type THtmlProps<TStyle = Record<string, any>, TClassName = string> = GenericParentComponent<TStyle, TClassName>;
 export type TSeparatorProps<TStyle = Record<string, any>, TClassName = ClassValue> = ComponentStyleProps<TStyle, TClassName>;
 export {};
+//# sourceMappingURL=types.d.ts.map

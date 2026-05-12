@@ -78,7 +78,6 @@ export type TImageProps<TStyle = Record<string, any>, TClassName = string> = {
   cntrClassName?: ClassValue;
   cntrStyle?: TStyle;
   captionClassName?: string;
-  noShadow?: boolean;
   sizes?: string;
   srcSet?: string;
 };
