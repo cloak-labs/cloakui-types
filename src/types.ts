@@ -4,7 +4,7 @@ type ClassValue = Parameters<CX>[0];
 
 export type ComponentStyleProps<
   TStyle = Record<string, any>,
-  TClassName = string
+  TClassName = string,
 > = {
   style?: TStyle;
   className?: TClassName;
@@ -17,18 +17,18 @@ export type WithChildren<T, TChildren = any> = T & {
 export type GenericParentComponent<
   TStyle = Record<string, any>,
   TClassName = string,
-  TChildren = any
+  TChildren = any,
 > = WithChildren<ComponentStyleProps<TStyle, TClassName>, TChildren>;
 export type GenericParentComponentWithCx<
   TStyle = Record<string, any>,
-  TChildren = any
+  TChildren = any,
 > = GenericParentComponent<TStyle, ClassValue, TChildren>;
 
 export type ContainerProps<
   TStyle = Record<string, any>,
   TClassName = string,
   TChildren = any,
-  TAs = string
+  TAs = string,
 > = GenericParentComponent<TStyle, TClassName, TChildren> & {
   cntrClassName?: string;
   as?: TAs;
@@ -37,13 +37,13 @@ export type ContainerProps<
 export type TTypographyProps<
   TStyle = Record<string, any>,
   TClassName = string,
-  TChildren = any
+  TChildren = any,
 > = GenericParentComponent<TStyle, TClassName, TChildren>;
 
 export type TTypographyListProps<
   TStyle = Record<string, any>,
   TClassName = ClassValue,
-  TChildren = any
+  TChildren = any,
 > = TTypographyProps<TStyle, TClassName, TChildren> & {
   as: "ol" | "ul";
 };
@@ -51,7 +51,7 @@ export type TTypographyListProps<
 export type TTypographyListItemProps<
   TStyle = Record<string, any>,
   TClassName = ClassValue,
-  TChildren = any
+  TChildren = any,
 > = TTypographyProps<TStyle, TClassName, TChildren> & {
   content: string;
 };
@@ -59,7 +59,7 @@ export type TTypographyListItemProps<
 export type TTypographyBlockquoteProps<
   TStyle = Record<string, any>,
   TClassName = ClassValue,
-  TChildren = any
+  TChildren = any,
 > = TTypographyProps<TStyle, TClassName, TChildren> & {
   citation?: string;
   citationClassName?: string;
@@ -84,10 +84,10 @@ export type TImageProps<TStyle = Record<string, any>, TClassName = string> = {
 
 export type THtmlProps<
   TStyle = Record<string, any>,
-  TClassName = string
+  TClassName = string,
 > = GenericParentComponent<TStyle, TClassName>;
 
 export type TSeparatorProps<
   TStyle = Record<string, any>,
-  TClassName = ClassValue
+  TClassName = ClassValue,
 > = ComponentStyleProps<TStyle, TClassName>;
