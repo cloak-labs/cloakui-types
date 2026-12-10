@@ -1,5 +1,4 @@
-import type { CX } from "cva";
-type ClassValue = Parameters<CX>[0];
+type ClassValue = ClassValue[] | Record<string, any> | string | number | null | boolean | undefined;
 export type ComponentStyleProps<TStyle = Record<string, any>, TClassName = string> = {
     style?: TStyle;
     className?: TClassName;

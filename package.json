@@ -45,8 +45,5 @@
   },
   "publishConfig": {
     "access": "public"
-  },
-  "dependencies": {
-    "cva": "1.0.0-beta.1"
   }
 }
